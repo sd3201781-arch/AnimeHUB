@@ -8,6 +8,17 @@
     "backgroundColor": "#0f1020",
     "android": {
       "package": "com.animehub.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "AnimeHUB",
+      "shortName": "AnimeHUB",
+      "backgroundColor": "#0f1020",
+      "themeColor": "#0f1020"
+    },
+    "experiments": {
+      "baseUrl": "/AnimeHUB"
     }
   }
 }
