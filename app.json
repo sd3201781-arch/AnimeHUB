@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "AnimeHUB",
+    "slug": "animehub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0f1020",
+    "android": {
+      "package": "com.animehub.app"
+    }
+  }
+}
